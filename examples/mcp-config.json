@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "java-diagnostics": {
+      "command": "/Users/levi/develop/project/my/vibe/java-diagnostics-mcp/scripts/run.sh"
+    }
+  }
+}
