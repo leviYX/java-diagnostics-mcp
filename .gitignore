@@ -1,0 +1,5 @@
+target/
+.tools/
+recordings/
+*.log
+.DS_Store
